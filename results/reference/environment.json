@@ -1,0 +1,7 @@
+{
+  "python": "3.11.13 (main, Jun  5 2025, 13:12:00) [GCC 11.2.0]",
+  "torch": "2.4.1+cu124",
+  "cuda": "12.4",
+  "cudnn": 90100,
+  "platform": "Linux-6.11.0-25-generic-x86_64-with-glibc2.39"
+}

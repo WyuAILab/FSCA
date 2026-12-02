@@ -1,0 +1,7 @@
+torch==2.4.1
+numpy==2.1.2
+scipy==1.15.3
+scikit-learn==1.7.0
+torchmetrics==1.7.3
+tqdm==4.67.1
+matplotlib==3.10.3

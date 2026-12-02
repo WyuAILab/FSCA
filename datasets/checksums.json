@@ -1,0 +1,50 @@
+{
+  "Houston_7gt/Houston13.mat": {
+    "bytes": 129539267,
+    "sha256": "24bc1743f1b174ce37b9658daf318b0fe3932284a93c13794d99945fdb04215b"
+  },
+  "Houston_7gt/Houston13_7gt.mat": {
+    "bytes": 6927,
+    "sha256": "6c6accb068b952af22535ec9d393ab5c6f938ad4b7db7d20467d11934f90d056"
+  },
+  "Houston18/Houston18_OS.npy": {
+    "bytes": 550189184,
+    "sha256": "b9787c95c59f129ba7d66bc5f319ff75383ea6b3577ff9773d70b93d82375834"
+  },
+  "Houston18/Houston18_OS_gt.npy": {
+    "bytes": 1432912,
+    "sha256": "7e806c45cae7d3052b946ef83ea411b49af5c9195ddc45742fa2d7ca1a1a33bd"
+  },
+  "HyRANK/Dioni.mat": {
+    "bytes": 85284584,
+    "sha256": "4c35ec4a9af0c52ab25673813dc00beffe31366c3b0064102e2deb70dd3fc339"
+  },
+  "HyRANK/Dioni_gt_out68.mat": {
+    "bytes": 9782,
+    "sha256": "24eb0f79423a63d2720067f60d779e9d9b1577dd59354af1557659d6846921b8"
+  },
+  "HyRANK/Loukia.mat": {
+    "bytes": 58231806,
+    "sha256": "92b2482f260b22bada0d1c5827d36c9638d944c5a34d408d4af5888a3c4b10fe"
+  },
+  "HyRANK/Loukia_gt_out68.mat": {
+    "bytes": 8624,
+    "sha256": "861a9d8680ee2885ab96ce65a9e64eacca9076affc86b8aae0713d5f26d042dc"
+  },
+  "Pavia_7gt/paviaU.mat": {
+    "bytes": 34458047,
+    "sha256": "b62eec5af89f6d3e51901244c23cdc9292980e4d05597e53709d68ee8063f5dc"
+  },
+  "Pavia_7gt/paviaU_gt_7.mat": {
+    "bytes": 10097,
+    "sha256": "72e1724a9dd54de3cfe857ddba134246693103a0d1ef9f5a2d8664fe141b5559"
+  },
+  "PaviaC/PaviaC_OS.npy": {
+    "bytes": 159862688,
+    "sha256": "c95e9bd2eeea1b3e44763dd5031f24db1f791cdd35dd4316c00cc07f2cdc3d3b"
+  },
+  "PaviaC/PaviaC_OS_gt.npy": {
+    "bytes": 6269248,
+    "sha256": "a8bb0854dff86f05b74b6cfcfdd8b1173d27749e54c99be763283d97366d8e03"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "verification_date": "2026-12-02",
+  "reference_reproduction": {
+    "implementation": "original verified experiment snapshot",
+    "tasks": [
+      "HU",
+      "Dioni",
+      "PU"
+    ],
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "completed_runs": 30,
+    "metrics_checked": [
+      "aa_known",
+      "unknown",
+      "hos"
+    ],
+    "all_per_seed_metrics_equal": true
+  },
+  "release_equivalence": {
+    "passed": [
+      "HU/complete",
+      "HU/no_gate",
+      "HU/fixed05",
+      "HU/global",
+      "Dioni/complete",
+      "Dioni/no_gate",
+      "Dioni/fixed05",
+      "Dioni/global",
+      "PU/complete",
+      "PU/no_gate",
+      "PU/fixed05",
+      "PU/global"
+    ],
+    "count": 12,
+    "comparison": "Exact tensor equality for initialization, RNG state, warm-up, joint losses, updates, thresholds, metrics and inference. Synthetic batches, CPU."
+  },
+  "release_full_training": {
+    "task": "HU",
+    "seed": 1,
+    "warmup_epochs": 20,
+    "adaptation_epochs": 200,
+    "exact_match_all_metrics": true,
+    "max_abs_delta_pp": {
+      "aa_known": 0.0,
+      "unknown": 0.0,
+      "hos": 0.0
+    },
+    "fresh": {
+      "oa": 0.5619226098060608,
+      "aa": 0.5996471643447876,
+      "classes_acc": [
+        0.41677722334861755,
+        0.6315303444862366,
+        0.5357756614685059,
+        0.9924812316894531,
+        0.6807301640510559,
+        0.5622698068618774,
+        0.3994462192058563,
+        0.5781670212745667
+      ],
+      "oa_known": 0.5560361742973328,
+      "aa_known": 0.602715790271759,
+      "unknown": 0.5781670212745667,
+      "hos": 0.5901862382888794,
+      "hos_weight": 0.5959849953651428
+    }
+  },
+  "release_checks": {
+    "python_version": "3.11.13",
+    "python_compilation": "passed",
+    "unit_tests_passed": 3,
+    "dataset_files_sha256_verified": 12
+  }
+}
