@@ -11,7 +11,7 @@ Official implementation of **FSCA**, which adapts to complete unlabeled hyperspe
 Python 3.11, PyTorch 2.4.1, and CUDA 12.4. Experiments were run on an NVIDIA RTX 3090.
 
 ```bash
-git clone https://github.com/iuxuan/FSCA.git
+git clone https://github.com/WyuAILab/FSCA.git
 cd FSCA
 conda env create -f environment.yml
 conda activate fsca
